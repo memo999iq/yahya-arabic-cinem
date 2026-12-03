@@ -1,0 +1,25 @@
+{
+  "name": "stremio-arabic-addon",
+  "version": "1.0.0",
+  "description": "إضافة Stremio متكاملة للمحتوى العربي (أفلام عربية، مسلسلات عربية، وأعمال مدبلجة للعربية)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "stremio",
+    "stremio-addon",
+    "arabic",
+    "movies",
+    "series",
+    "anime",
+    "dubbed"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10"
+  }
+}
